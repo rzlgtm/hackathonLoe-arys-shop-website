@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Арыс Магазин Строй Материалов</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <header>
+    <div class = "upperH">
+      <nav>
+        <a href = "instagram.com" target = "_blank"><img src= "instagram icon.png" width = "35px" title = "instagram"></a>
+        <a href = ""><img src = "green phone.png" width = "40px" title = "phone"></a>
+      </nav>
+    </div>
+    <div class = "lowerH">
+      <div class = "left"><a href = "index.html"><img src = "logo.png" width = "200px"></a></div>
+      <div class = "right" id = "up1">
+        <nav>
+            <a href = "#about-us" title = "about us">О нас</a>
+            <a href = "products.html" title = "products">Строй-материалы</a>
+            <a href = "services.html" title = "services">Услуги</a>
+            <a href = "community.html" title = "volunteers">Сообщество</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <!--BUTTON TO SCROLL UP-->
+  <button onclick="topFunction()" id="topscroller" title="Go to top"><img src="arrowtop.png" width="18px"></button>
+
+  <!-- Slideshow container -->
+  <div class="slideshow-container">
+
+    <!-- Slide 1 -->
+    <div class="mySlides fade">
+      <div class="slider-content">
+        <div class = "slider-text">
+          <h2>Дәстүр мен қауымдастық технологиямен тоғысқан жерде...</h2>
+          <p>Арыс - современные строительные решения в сердце Калбатау.</p>
+        </div>
+        <img src = "phanera.png">
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="mySlides fade">
+      <div class="slider-content">
+        <div class = "slider-text">
+          <h2>Бесплатная консультация от волонтеров</h2>
+          <p>Получите советы от студентов- дизайнеров и архитекторов онлайн.</p>
+        </div>
+        <img src = "students.png" >
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="mySlides fade">
+      <div class="slider-content">
+        <div class = "slider-text">
+          <h2>Мастер-классы для строителей</h2>
+          <p>Повышайте знания вместе с нами.</p>
+        </div>
+        <img src = "uslugi.png" >
+      </div>
+    </div>
+
+    <!-- Navigation buttons -->
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+  </div>
+
+<!-- Dots -->
+  <div class="dot-container">
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+  </div>
+
+  <main>
+    <div id = "about-us">
+      <div class = "about-us-main">
+        <h2>О нас</h2>
+        <div class = "about-us-text">
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+          <img src = "shop.png" width = "500px" title = "building">
+        </div>
+      </div>
+      <nav class = "about-us-links">
+        <a href = "">Наши волонтеры</a>
+        <a href = "">Даты мастерской</a>
+        <a href = "">Строй-материалы</a>
+      </nav>
+    </div>
+
+    <div class = "special-offers">
+      <h2>Специальные предложения</h2>
+      <nav class = "special-offers-catalog">
+        <a href = "services.html#installment">
+          <div class = "special-offers-block">
+            <p>Рассрочки</p>
+            <img src = "kaspi logo.png">
+          </div>
+        </a>
+        <a href = "services.html#packages">
+          <div class = "special-offers-block">
+            <p>Пакеты услуг</p>
+            <img src = "uslugi.png">
+          </div>
+        </a>
+        <a href = "services.html#special-offers">
+          <div class = "special-offers-block">
+            <p>Для ИП в сфере строительства</p>
+            <img src = "helmet.png">
+          </div>
+        </a>
+      </nav>
+    </div>
+
+    <div class = "our-partners">
+      <h2>Наши партнеры</h2>
+      <nav class = "our-partners-catalog">
+        <a href = "" target ="_blank"><img src = "kaspi logo.png" width = "200px"></a>
+        <a href = "" target="_blank">ИП по сфере строительства</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer>
+    <div class = "upperL">
+      <div class = "footer-form">
+          <h3>Хотите быть частью нас или заинтересованы в материалах? Оставьте номер - мы вам перезвоним</h3>
+          <form id = "phoneForm" action="" method="post">
+              <input type="tel" name="phone" placeholder="Введите свой номер телефона...">
+              <button type="submit" onclick="sendForm()">Отправить</button>
+          </form>
+      </div>
+      <div class = "contacts">
+          <p>Улица Алимбетова, 27, с.Калбатау, Жарминский район, Абай область</p>
+          <p>Ежедневно с 09:00 до 18:00</p>
+          <p>Телефон: +7 701 454 18 83</p>
+      </div>
+    </div>
+    <div class = "map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2600.246616939104!2d81.56881637653613!3d49.32854956750502!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4292e10063fcc213%3A0x9d1cc09a15efa6a6!2z0JDRgNGL0YEg0prSsdGA0YvQu9GL0YE!5e0!3m2!1sen!2sus!4v1751917480001!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>    </div>
+  </footer>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
